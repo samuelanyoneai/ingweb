@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Variables CSS personalizables por empresa */
+:root {
+  --color-primary: #3B82F6;
+  --color-secondary: #6366F1;
+  --color-accent: #8B5CF6;
+  --color-sidebar: #1F2937;
+  --color-sidebar-text: #F9FAFB;
+  --font-family: 'Inter', sans-serif;
+}
+
+/* Aplicar fuente personalizada */
+body {
+  font-family: var(--font-family), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Clases utilitarias para colores personalizados */
+.bg-custom-primary { background-color: var(--color-primary); }
+.bg-custom-secondary { background-color: var(--color-secondary); }
+.bg-custom-accent { background-color: var(--color-accent); }
+.bg-custom-sidebar { background-color: var(--color-sidebar); }
+
+.text-custom-primary { color: var(--color-primary); }
+.text-custom-secondary { color: var(--color-secondary); }
+.text-custom-accent { color: var(--color-accent); }
+.text-custom-sidebar { color: var(--color-sidebar); }
+.text-custom-sidebar-text { color: var(--color-sidebar-text); }
+
+.border-custom-primary { border-color: var(--color-primary); }
+.border-custom-secondary { border-color: var(--color-secondary); }
+
+/* Hover states */
+.hover\:bg-custom-primary:hover { background-color: var(--color-primary); }
+.hover\:text-custom-primary:hover { color: var(--color-primary); }
+
+/* Focus states */
+.focus\:ring-custom-primary:focus { 
+  --tw-ring-color: var(--color-primary);
+  --tw-ring-opacity: 0.5;
+}
